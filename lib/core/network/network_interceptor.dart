@@ -1,8 +1,4 @@
-import 'package:app/data/data_sources/local/local_storage.dart';
-import 'package:dio/dio.dart';
-
-import '../../di/dependency_injection.dart';
-import '../utils/app_logger_util.dart';
+import '../exports/index.dart';
 
 class NetworkInterceptor extends Interceptor {
   @override
@@ -29,9 +25,9 @@ class NetworkInterceptor extends Interceptor {
     RequestOptions options,
     RequestInterceptorHandler handler,
   ) async {
-    final result = await sl<LocalStorageService>().getBearerToken();
+    final result = sl<LocalStorageService>().getBearerToken();
 
-    if (result != null && result.isNotEmpty) {
+    if (result.isNotEmpty) {
       options.headers['Authorization'] = 'Bearer $result';
     }
 

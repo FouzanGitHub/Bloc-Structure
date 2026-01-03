@@ -1,10 +1,4 @@
-import 'package:app/data/data_sources/local/local_storage.dart';
-import 'package:dio/dio.dart';
-import '../../di/dependency_injection.dart';
-import '../constants/env_file.dart';
-import '../constants/routes.dart';
-import '../constants/urls.dart';
-import '../navigation/navigation.dart';
+import '../exports/index.dart';
 
 class TokenRefreshInterceptor extends Interceptor {
   final Dio dio;
@@ -17,7 +11,7 @@ class TokenRefreshInterceptor extends Interceptor {
   ) async {
     // Check if the error is 401 Unauthorized
     if (err.response?.statusCode == 401) {
-      final refreshToken = await sl<LocalStorageService>().getRefreshToken();
+      final refreshToken = sl<LocalStorageService>().getRefreshToken();
 
       // If no refresh token, proceed with the error
       if (refreshToken.isEmpty) {

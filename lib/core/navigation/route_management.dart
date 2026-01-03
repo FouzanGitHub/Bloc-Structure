@@ -1,8 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
-import '../../presentation/features/splash/view/splash_view.dart';
-import '../constants/routes.dart';
-import 'navigation.dart';
+import '../exports/index.dart';
+
 import 'transition_route.dart' as route;
 
 class AppRouter {

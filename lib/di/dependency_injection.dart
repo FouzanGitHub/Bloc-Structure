@@ -1,7 +1,4 @@
-import 'package:get_it/get_it.dart';
-
-import '../core/network/network_repository.dart';
-import '../data/data_sources/local/local_storage.dart';
+import '../core/exports/index.dart';
 
 final sl = GetIt.I;
 

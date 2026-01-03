@@ -1,8 +1,6 @@
 import 'dart:convert';
 
-import 'package:get_storage/get_storage.dart';
-
-import '../../../core/utils/app_logger_util.dart';
+import '../../../core/exports/index.dart';
 import '../../models/user/user_model.dart';
 
 class LocalStorageService {
@@ -35,10 +33,6 @@ class LocalStorageService {
     }
     return null;
   }
-  // code for hassam
-  // UserModel getUser() {
-  //   return sl<UserStore>().state;
-  // }
 
   int getMessagesCount() {
     final string = getString("messagesCount");

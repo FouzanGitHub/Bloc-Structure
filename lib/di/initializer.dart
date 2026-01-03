@@ -1,10 +1,4 @@
-import 'package:flutter/services.dart';
-import 'package:flutter/widgets.dart';
-import 'package:get_storage/get_storage.dart';
-import 'package:responsive_framework/responsive_framework.dart';
-
-import '../data/data_sources/local/local_storage.dart';
-import 'dependency_injection.dart';
+import '../core/exports/index.dart';
 
 class Initializer {
   static Future<void> initialize() async {

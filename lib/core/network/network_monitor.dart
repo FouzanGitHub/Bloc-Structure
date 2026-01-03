@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:connectivity_plus/connectivity_plus.dart';
+import '../exports/index.dart';
 
 class NetworkMonitor {
   final _connectivity = Connectivity();

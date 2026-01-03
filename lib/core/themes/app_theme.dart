@@ -1,8 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:flutter/widgets.dart';
-
-import '../constants/colors.dart';
+import '../exports/index.dart';
 
 class AppTheme {
   static ThemeData getTheme(BuildContext context) {

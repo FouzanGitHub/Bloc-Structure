@@ -1,12 +1,5 @@
-import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
-import '../../di/initializer.dart';
-import '../constants/env_file.dart';
-import 'failure.dart';
-import 'package:pretty_dio_logger/pretty_dio_logger.dart';
-import 'network_interceptor.dart';
-import 'network_response.dart';
-import 'refresh_token_interceptor.dart';
+import '../exports/index.dart';
 
 class ApiService {
   final Dio _dio;

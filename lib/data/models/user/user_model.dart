@@ -45,7 +45,7 @@ class UserModel {
   final bool? isActive;
   final String? accessToken;
   final String? refreshToken;
-  final bool? TFA_enabled;
+
   final String? parentId;
   final String? underName;
   final UserRole? underRole;
@@ -64,7 +64,7 @@ class UserModel {
     this.isActive,
     this.accessToken,
     this.refreshToken,
-    this.TFA_enabled,
+
     this.parentId,
     this.underName,
     this.underRole,
@@ -85,7 +85,7 @@ class UserModel {
       role: stringToUserRole(json['role'] as String? ?? ''),
       accessToken: json['accessToken'] as String?,
       refreshToken: json['refreshToken'] as String?,
-      TFA_enabled: json['TFA_enabled'] as bool?,
+
       parentId: json['parentId'] as String?,
       underName: json['underName'] as String?,
       underRole: json['underRole'] != null
@@ -126,7 +126,7 @@ class UserModel {
       'IsActive': isActive,
       'accessToken': accessToken,
       'refreshToken': refreshToken,
-      'TFA_enabled': TFA_enabled,
+
       'parentId': parentId,
       'underName': underName,
       'underRole': underRole != null ? userRoleToString(underRole!) : null,
@@ -145,7 +145,7 @@ class UserModel {
       'phoneNumber': phoneNumber,
       'address': address,
       'parentId': parentId,
-      'TFA_enabled': TFA_enabled,
+
       'allowDeviceCreation': allowDeviceCreation,
       'allowUserCreation': allowUserCreation,
       'allowPlantCreation': allowPlantCreation,
@@ -155,7 +155,7 @@ class UserModel {
   factory UserModel.dummy({UserRole? role}) => UserModel(
     id: "1",
     email: "drewcano@gmail.com",
-    name: "Drew Cano",
+    name: "Drew",
     phoneNumber: "+1234567890",
     address: "123 Main St",
     role: role ?? UserRole.admin,
@@ -163,7 +163,6 @@ class UserModel {
     parentId: null,
     underName: null,
     underRole: null,
-    TFA_enabled: false,
     allowDeviceCreation: true,
     allowUserCreation: true,
     allowPlantCreation: true,
@@ -180,7 +179,7 @@ class UserModel {
     bool? isActive,
     String? accessToken,
     String? refreshToken,
-    bool? TFA_enabled,
+
     String? parentId,
     String? underName,
     UserRole? underRole,
@@ -199,7 +198,7 @@ class UserModel {
       isActive: isActive ?? this.isActive,
       accessToken: accessToken ?? this.accessToken,
       refreshToken: refreshToken ?? this.refreshToken,
-      TFA_enabled: TFA_enabled ?? this.TFA_enabled,
+
       parentId: parentId ?? this.parentId,
       underName: underName ?? this.underName,
       underRole: underRole ?? this.underRole,

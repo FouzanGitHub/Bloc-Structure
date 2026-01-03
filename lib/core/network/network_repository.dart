@@ -1,9 +1,6 @@
 import 'dart:async';
 import 'dart:developer';
-import 'package:dio/dio.dart';
-import 'api_service.dart';
-import 'network_monitor.dart';
-import 'network_response.dart';
+import '../exports/index.dart';
 
 class NetworkRepository {
   final ApiService dioClient = ApiService();

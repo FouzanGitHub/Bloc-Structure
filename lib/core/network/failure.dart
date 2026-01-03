@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:developer';
 
-import 'package:dio/dio.dart';
+import '../exports/index.dart';
 
 class RetryInterceptor extends Interceptor {
   final Dio dio;

@@ -1,9 +1,7 @@
-import 'package:flutter/material.dart';
+import 'core/exports/index.dart';
 
-import 'di/initializer.dart';
-import 'my_app.dart';
-
-void main() {
+void main() async {
+  await dotenv.load(fileName: ".env");
   Initializer.initialize();
   runApp(const MyApp());
 }
