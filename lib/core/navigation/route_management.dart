@@ -7,8 +7,8 @@ class AppRouter {
     navigatorKey: AppNavigation.navigatorKey,
     routes: [
       route.TransitionRoute.fadeTransitionRoute(
-        path: '/',
-        name: Routes.splash,
+        path: Routes.splash,
+        name: Routes.splash.name,
         shouldRedirect: false,
         pageBuilder: (context, state) => const SplashView(),
       ),

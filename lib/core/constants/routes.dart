@@ -5,3 +5,9 @@ class Routes {
   static const twoFA = 'twoFA';
   static const verifyOtp = 'verifyOtp';
 }
+
+extension RouteNameX on String {
+  String get name {
+    return this == '/' ? 'splash' : substring(1);
+  }
+}
